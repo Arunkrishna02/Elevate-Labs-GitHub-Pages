@@ -29,4 +29,4 @@ Open http://127.0.0.1:8000 in your browser.
 https://github.com/Arunkrishna02/Elevate-Labs-GitHub-Pages
 
 ## Deployment
-The website will be published using GitHub Pages.
+Live website: https://arunkrishna02.github.io/Elevate-Labs-GitHub-Pages/
